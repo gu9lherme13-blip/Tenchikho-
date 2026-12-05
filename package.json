@@ -1,0 +1,10 @@
+{
+  "name": "tenchikho-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Painel TENCHIKHO com API de persistência",
+  "main": "server.js",
+  "scripts": {"start": "node server.js"},
+  "engines": {"node": ">=20 <23"},
+  "dependencies": {"express": "^4.21.2"}
+}
